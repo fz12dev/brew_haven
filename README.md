@@ -1,16 +1,67 @@
-# React + Vite
+# ☕ Brew Haven – Premium Café E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Brew Haven is a modern and fully responsive Anti Gravity café e-commerce website built with React and Vite. It features a premium coffee-shop inspired design where users can browse artisan coffee products, add items to cart, manage a wishlist, and complete a seamless checkout experience.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+🌐 https://brew-haven.vercel.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📂 GitHub Repository
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🔗 https://github.com/fz12dev/brew-haven-cafe-ecommerce
+
+---
+
+## ✨ Features
+
+- 🏠 Beautiful Home Page with Hero Section
+- 🛍️ Shop Page with Search, Filters, Sorting, and Pagination
+- 📄 Product Details Page
+- 🛒 Shopping Cart with Quantity Management
+- ❤️ Wishlist Functionality
+- 🔐 Login and Signup Pages
+- 💳 Checkout Page
+- 📞 Contact Page
+- 🚫 Custom 404 Page
+- 📱 Fully Responsive Design
+- ✨ Smooth Animations with Framer Motion
+- 💾 LocalStorage Persistence
+- ♻️ Reusable Component Architecture
+
+---
+
+## 🛠️ Tech Stack
+
+- Anti Gravity
+- React
+- Vite
+- Tailwind CSS
+- Framer Motion
+- React Router DOM
+- Context API
+- Lucide React
+- clsx
+- tailwind-merge
+
+---
+
+## 📁 Project Structure
+
+```bash
+brew-haven-cafe-ecommerce/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── contexts/
+│   ├── hooks/
+│   ├── data/
+│   ├── utils/
+│   ├── App.jsx
+│   └── main.jsx
+├── package.json
+└── README.md
