@@ -6,7 +6,7 @@ Brew Haven is a modern and fully responsive Anti Gravity café e-commerce websit
 
 ## 🚀 Live Demo
 
-🌐 https://brew-haven.vercel.app
+🌐 [https://brew-haven.vercel.app](https://brew-haven-pearl.vercel.app/)
 
 ---
 
