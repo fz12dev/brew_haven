@@ -1,0 +1,190 @@
+export const categories = [
+  { id: 'coffee', name: 'Artisan Coffee', description: 'Freshly roasted beans from around the world.' },
+  { id: 'cold-brew', name: 'Cold Brews', description: 'Smooth, refreshing cold brewed coffee.' },
+  { id: 'tea', name: 'Premium Tea', description: 'Carefully selected loose leaf teas.' },
+  { id: 'snacks', name: 'Café Snacks', description: 'Delicious treats to pair with your drink.' },
+  { id: 'accessories', name: 'Accessories', description: 'Brewing gear and café merch.' }
+];
+
+export const products = [
+  {
+    id: 'p1',
+    name: 'Ethiopian Yirgacheffe',
+    category: 'coffee',
+    price: 18.99,
+    rating: 4.8,
+    reviews: 124,
+    image: 'https://images.unsplash.com/photo-1559525839-b184a4d698c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    description: 'A light roast with bright acidity, featuring notes of jasmine, bergamot, and blueberry.',
+    featured: true,
+    bestSeller: true
+  },
+  {
+    id: 'p2',
+    name: 'Sumatra Mandheling',
+    category: 'coffee',
+    price: 17.50,
+    rating: 4.6,
+    reviews: 89,
+    image: 'https://images.unsplash.com/photo-1587734195503-904fca47e0e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    description: 'A full-bodied dark roast with low acidity, offering earthy, herbal, and spicy flavor notes.',
+    featured: false,
+    bestSeller: false
+  },
+  {
+    id: 'p3',
+    name: 'Signature Cold Brew',
+    category: 'cold-brew',
+    price: 5.99,
+    rating: 4.9,
+    reviews: 210,
+    image: 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    description: 'Our house blend steeped for 24 hours. Smooth, chocolatey, and incredibly refreshing.',
+    featured: true,
+    bestSeller: true
+  },
+  {
+    id: 'p4',
+    name: 'Matcha Green Tea',
+    category: 'tea',
+    price: 24.00,
+    rating: 4.7,
+    reviews: 156,
+    image: 'https://www.justonecookbook.com/wp-content/uploads/2025/12/Matcha-Latte-4598-I-2.jpg',
+    description: 'Ceremonial grade organic matcha from Uji, Japan. Rich in umami and vibrant green.',
+    featured: false,
+    bestSeller: true
+  },
+  {
+    id: 'p5',
+    name: 'Almond Biscotti',
+    category: 'snacks',
+    price: 3.50,
+    rating: 4.5,
+    reviews: 65,
+    image: 'https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/O6NFMZYWOVFW5NMDU642XBLC3E.jpg?auth=148b4f35b18029322232203b064263b2a206585b7e9e3d76c6677ccf93dc35ca&width=1440',
+    description: 'Classic Italian twice-baked cookies, perfect for dipping in your morning coffee.',
+    featured: false,
+    bestSeller: false
+  },
+  {
+    id: 'p6',
+    name: 'Pour-Over Coffee Maker',
+    category: 'accessories',
+    price: 35.00,
+    rating: 4.8,
+    reviews: 92,
+    image: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    description: 'Elegant glass pour-over coffee maker with a reusable stainless steel filter.',
+    featured: true,
+    bestSeller: false
+  },
+  {
+    id: 'p7',
+    name: 'Nitro Cold Brew Cans',
+    category: 'cold-brew',
+    price: 15.99,
+    rating: 4.7,
+    reviews: 112,
+    image: 'https://nordico.coffee/wp-content/uploads/2025/12/Gemini_Generated_Image_odast5odast5odas-1-scaled.png',
+    description: '4-pack of our nitro-infused cold brew. Velvety texture and naturally sweet.',
+    featured: false,
+    bestSeller: false
+  },
+  {
+    id: 'p8',
+    name: 'Earl Grey Reserve',
+    category: 'tea',
+    price: 14.50,
+    rating: 4.6,
+    reviews: 78,
+    image: 'https://images.unsplash.com/photo-1597481499750-3e6b22637e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    description: 'Premium black tea blended with the finest oil of bergamot from Italy.',
+    featured: false,
+    bestSeller: false
+  },
+  {
+    id: 'p9',
+    name: 'French Press Classic',
+    category: 'coffee',
+    price: 16.99,
+    rating: 4.8,
+    reviews: 95,
+    image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    description: 'A medium-dark roast specifically blended for French press brewing. Rich and robust.',
+    featured: true,
+    bestSeller: false
+  },
+  {
+    id: 'p10',
+    name: 'Chemex Coffee Maker',
+    category: 'accessories',
+    price: 45.00,
+    rating: 4.9,
+    reviews: 120,
+    image: 'https://i.pinimg.com/736x/13/95/4e/13954e4623909988238c9bf0b6a123f2.jpg',
+    description: 'A classic pour-over brewer that produces a clean, flavorful cup of coffee.',
+    featured: true,
+    bestSeller: false
+  },
+  {
+    id: 'p11',
+    name: 'Organic Matcha Green Tea Powder',
+    category: 'tea',
+    price: 22.00,
+    rating: 4.9,
+    reviews: 89,
+    image: 'https://i.pinimg.com/736x/6d/df/6d/6ddf6d151fc61b6be8efbf9d00736a88.jpg',
+    description: 'Ceremonial grade organic matcha powder. Rich in antioxidants and naturally energizing.',
+    featured: true,
+    bestSeller: false
+  },
+  {
+    id: 'p12',
+    name: 'Almond Croissant',
+    category: 'snacks',
+    price: 4.50,
+    rating: 4.6,
+    reviews: 150,
+    image: 'https://i.pinimg.com/736x/55/67/ba/5567ba6b708e3845cc8b061ef0a028b6.jpg',
+    description: 'Flaky, buttery croissant filled with rich almond paste and topped with sliced almonds.',
+    featured: true,
+    bestSeller: true
+  },
+  {
+    id: 'p13',
+    name: 'Breakfast Muffin',
+    category: 'snacks',
+    price: 2.50,
+    rating: 4.5,
+    reviews: 120,
+    image: 'https://i.pinimg.com/736x/4e/a4/89/4ea489445c5b485bca0551fef238165b.jpg',
+    description: 'Freshly baked blueberry muffins, perfect for a quick breakfast on the go.',
+    featured: false,
+    bestSeller: false
+  },
+  {
+    id: 'p14',
+    name: 'Chocolate Chip Cookie',
+    category: 'snacks',
+    price: 2.00,
+    rating: 4.7,
+    reviews: 200,
+    image: 'https://i.pinimg.com/736x/87/29/81/872981a89480d172fd4a094052ad5da0.jpg',
+    description: 'Classic chocolate chip cookies with a rich, buttery flavor and perfectly melted chocolate chips.',
+    featured: true,
+    bestSeller: true
+  },
+  {
+    id: 'p15',
+    name: 'Cold Brew Coffee Maker',
+    category: 'accessories',
+    price: 39.99,
+    rating: 4.8,
+    reviews: 150,
+    image: 'https://cdn.thewirecutter.com/wp-content/media/2021/04/french-press-2048px-1173-3x2-1.jpg?auto=webp&quality=75&crop=1:1,smart&width=1024',
+    description: 'Easy-to-use cold brew coffee maker for smooth, flavorful cold brew at home.',
+    featured: true,
+    bestSeller: false
+  }
+];
