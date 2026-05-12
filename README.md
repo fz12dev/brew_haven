@@ -12,7 +12,7 @@ Brew Haven is a modern and fully responsive Anti Gravity café e-commerce websit
 
 ## 📂 GitHub Repository
 
-🔗 https://github.com/fz12dev/brew-haven-cafe-ecommerce
+🔗[ https://github.com/fz12dev/brew-haven-cafe-ecommerce](https://github.com/fz12dev/brew_haven)
 
 ---
 
